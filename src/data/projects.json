@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-26T17:18:10.203Z",
+  "generatedAt": "2026-12-07T15:20:41.499Z",
   "projects": [
     {
       "slug": "ghost-proxy",
@@ -195,6 +195,28 @@
         "Arguments"
       ],
       "caseStudy": "/lab/foundations/",
+      "cover": ""
+    },
+    {
+      "slug": "xaga-connect",
+      "name": "xaga-connect",
+      "tagline": "Linux ↔ Android connectivity app: screen mirroring, input control, file transfer, clipboard, and more",
+      "description": "Linux ↔ Android connectivity app: screen mirroring, input control, file transfer, clipboard, and more",
+      "url": "https://github.com/yedu1337/xaga-connect",
+      "homepage": "",
+      "language": "Mixed",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "score": 60,
+      "category": "featured",
+      "pinned": false,
+      "createdAt": "2026-11-29T11:20:09Z",
+      "pushedAt": "2026-12-01T14:45:23Z",
+      "release": "",
+      "license": "NOASSERTION",
+      "highlights": [],
+      "caseStudy": "",
       "cover": ""
     }
   ]
