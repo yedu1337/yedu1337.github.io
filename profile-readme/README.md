@@ -15,6 +15,7 @@
 | --- | --- | --- |
 | [Ghost-Proxy](https://github.com/yedu1337/Ghost-Proxy) | An encrypted SOCKS5 tunnel for hostile networks. | Go |
 | [Guardian-Eye](https://github.com/yedu1337/Guardian-Eye) | Real-time fall, gesture, and voice emergency detection. | Python / JavaScript |
+| [xaga-connect](https://github.com/yedu1337/xaga-connect) | Linux ↔ Android connectivity app: screen mirroring, input control, file transfer, clipboard, and more | Mixed |
 <!-- PROJECTS:END -->
 
 ## Lab notes
